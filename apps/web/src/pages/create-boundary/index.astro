@@ -2,6 +2,7 @@
 import Base from "@/layouts/base.astro";
 import Tool from "@/components/create-boundary/tool";
 import { HelpButton } from "@/components/create-boundary/help-dialog";
+import { SupportButton } from "@/components/create-boundary/support-dialog";
 ---
 
 <Base title="地块边界文件制作">
@@ -19,6 +20,7 @@ import { HelpButton } from "@/components/create-boundary/help-dialog";
         </a>
         <div class="flex shrink-0 items-center gap-4">
           <HelpButton client:load />
+          <SupportButton client:load />
           <a
             href="https://www.npmjs.com/package/@liuxspro/create-boundary-cli"
             target="_blank"
