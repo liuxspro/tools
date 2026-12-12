@@ -1,6 +1,7 @@
 # create-boundary-cli
 
 根据地块边界文件（CSV / KML / KMZ），生成 Shapefile 并打包为 ZIP 的命令行工具。
+生成的 ZIP 内为同名文件夹，例如 `初步调查002.zip` 解压后得到 `初步调查002/初步调查002.shp` 等五个文件。
 
 ## 安装
 

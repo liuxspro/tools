@@ -200,11 +200,11 @@ test("投影坐标（X 列在前）：自动计算带号与面积", async () => 
   assert.equal(values.XZQMC, "示例区");
   assert.equal(values.XZQDM, "320000");
   assert.deepEqual(await readZipEntries(out), [
-    "初步调查102.cpg",
-    "初步调查102.dbf",
-    "初步调查102.prj",
-    "初步调查102.shp",
-    "初步调查102.shx",
+    "初步调查102/初步调查102.cpg",
+    "初步调查102/初步调查102.dbf",
+    "初步调查102/初步调查102.prj",
+    "初步调查102/初步调查102.shp",
+    "初步调查102/初步调查102.shx",
   ]);
 });
 
@@ -277,11 +277,11 @@ test("--ydmj / --dh 覆盖自动计算值，且不再提示自动计算", async 
   assert.equal(values.YDMJ, "129068.42");
   assert.equal(values.DH, "39");
   assert.deepEqual(await readZipEntries(out), [
-    "详细调查003.cpg",
-    "详细调查003.dbf",
-    "详细调查003.prj",
-    "详细调查003.shp",
-    "详细调查003.shx",
+    "详细调查003/详细调查003.cpg",
+    "详细调查003/详细调查003.dbf",
+    "详细调查003/详细调查003.prj",
+    "详细调查003/详细调查003.shp",
+    "详细调查003/详细调查003.shx",
   ]);
 });
 
@@ -356,11 +356,11 @@ test("未指定 -o 时默认输出到输入文件所在目录", async () => {
   assert.deepEqual(
     await readZipEntries(path.join(workdir, "详细调查007.zip")),
     [
-      "详细调查007.cpg",
-      "详细调查007.dbf",
-      "详细调查007.prj",
-      "详细调查007.shp",
-      "详细调查007.shx",
+      "详细调查007/详细调查007.cpg",
+      "详细调查007/详细调查007.dbf",
+      "详细调查007/详细调查007.prj",
+      "详细调查007/详细调查007.shp",
+      "详细调查007/详细调查007.shx",
     ],
   );
 });
@@ -527,11 +527,11 @@ test("KML：自动投影并计算带号与面积", async () => {
   assert.equal(values.DH, "39");
   assert.equal(values.YDMJ, "130241.50");
   assert.deepEqual(await readZipEntries(out), [
-    "初步调查301.cpg",
-    "初步调查301.dbf",
-    "初步调查301.prj",
-    "初步调查301.shp",
-    "初步调查301.shx",
+    "初步调查301/初步调查301.cpg",
+    "初步调查301/初步调查301.dbf",
+    "初步调查301/初步调查301.prj",
+    "初步调查301/初步调查301.shp",
+    "初步调查301/初步调查301.shx",
   ]);
 });
 

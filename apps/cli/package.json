@@ -1,6 +1,6 @@
 {
   "name": "@liuxspro/create-boundary-cli",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "生成地块调查边界 Shapefile ZIP 的命令行工具，包装 @liuxspro/create-boundary",
   "license": "ISC",
   "repository": {
@@ -38,7 +38,7 @@
     "start": "node dist/cli.js"
   },
   "devDependencies": {
-    "@liuxspro/create-boundary": "jsr:^0.4.0",
+    "@liuxspro/create-boundary": "jsr:^0.5.0",
     "@types/node": "^22.20.1",
     "jszip": "^3.10.2",
     "rolldown": "^1.2.7",

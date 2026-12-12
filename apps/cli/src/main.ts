@@ -56,6 +56,7 @@ const HELP =
                 --xzqmc <行政区名称> --xzqdm <行政区代码> [选项]
 
 根据地块边界文件生成 Shapefile 并打包为 ZIP。
+ZIP 内为同名文件夹，包含 .shp/.shx/.dbf/.prj/.cpg 五个文件。
 包装 @liuxspro/create-boundary 的 files_to_shp + make_boundary_zip。
 
 参数:
