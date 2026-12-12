@@ -174,7 +174,7 @@ export function HelpDialog({ open, onClose }: HelpDialogProps) {
 
           <Section title="输出文件">
             <p>
-              <Text text="生成 `阶段+地块代码.zip`，内含 CGCS2000 3 度带投影的 Shapefile 五件套（`.shp` `.shx` `.dbf` `.prj` `.cpg`）。所有数据只在本机浏览器中处理，不会上传。" />
+              <Text text="生成 `阶段+地块代码.zip`，ZIP 内为同名文件夹，包含 CGCS2000 3 度带投影的 Shapefile 五件套（`.shp` `.shx` `.dbf` `.prj` `.cpg`）。所有数据只在本机浏览器中处理，不会上传。" />
             </p>
             <p>
               <Text text="生成时可选择保存位置；浏览器不支持时直接下载到默认目录。" />

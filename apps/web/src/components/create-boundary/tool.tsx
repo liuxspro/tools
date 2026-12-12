@@ -814,8 +814,8 @@ export default function Tool() {
           </h2>
           <p className="mt-1 text-xs text-muted-foreground">
             输出 {form.stage}
-            {form.dkdm.trim() || "地块代码"}.zip，内含 CGCS2000 坐标系的
-            Shapefile 五件套。
+            {form.dkdm.trim() || "地块代码"}.zip，ZIP 内为同名文件夹，包含
+            CGCS2000 坐标系的 Shapefile 五件套。
           </p>
 
           <Button

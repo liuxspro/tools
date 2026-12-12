@@ -169,8 +169,8 @@ importers:
   apps/cli:
     devDependencies:
       '@liuxspro/create-boundary':
-        specifier: jsr:^0.4.0
-        version: '@jsr/liuxspro__create-boundary@0.4.0'
+        specifier: jsr:^0.5.0
+        version: '@jsr/liuxspro__create-boundary@0.5.0'
       '@types/node':
         specifier: ^22.20.1
         version: 22.20.5
@@ -190,8 +190,8 @@ importers:
         specifier: ^7.1.2
         version: 7.1.2(@types/node@22.20.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(yaml@2.9.1)
       '@jsr/liuxspro__create-boundary':
-        specifier: ^0.4.0
-        version: 0.4.0
+        specifier: ^0.5.0
+        version: 0.5.0
       '@jsr/liuxspro__geo':
         specifier: ^0.3.2
         version: 0.3.2
@@ -668,8 +668,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@jsr/liuxspro__create-boundary@0.4.0':
-    resolution: {integrity: sha512-O6206V+cRMuAQpCKgcCwps52QGx5Tg+A8T3tJis6Qnyh8eM89+QvZnJFlhhestBd9Hp+ZA0go6b9/UoYUUqnOg==, tarball: https://npm.jsr.io/~/11/@jsr/liuxspro__create-boundary/0.4.0.tgz}
+  '@jsr/liuxspro__create-boundary@0.5.0':
+    resolution: {integrity: sha512-NENSSQIkmRPMRToeXwwhSOXKYLgB5qDFYIJDjfnFHhHfGMLhSLxSTr2QxKu1M7DyLPAfZvkrIKru4O4ZLVwQgA==, tarball: https://npm.jsr.io/~/11/@jsr/liuxspro__create-boundary/0.5.0.tgz}
 
   '@jsr/liuxspro__geo@0.3.2':
     resolution: {integrity: sha512-GLoAp4J7yl/dizu0c8GCviNUsyc5Cu+4Ac7kewfKB/KL08aqWIJ59NaGu3DjnnSgYu8J98I60GZoHwTdWccf9g==, tarball: https://npm.jsr.io/~/11/@jsr/liuxspro__geo/0.3.2.tgz}
@@ -2795,7 +2795,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@jsr/liuxspro__create-boundary@0.4.0':
+  '@jsr/liuxspro__create-boundary@0.5.0':
     dependencies:
       '@jsr/liuxspro__geo': 0.3.2
       '@jsr/liuxspro__libs': 0.1.16
